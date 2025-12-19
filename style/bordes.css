@@ -1,0 +1,43 @@
+.grid-container{
+    display: grid;
+    grid-template-columns: 33% 33% auto;
+    gap: 50px;
+    background-color: grey;
+    padding: 15px;
+    justify-content: space-evenly;
+}
+
+.grid-container > div{
+    background-color: rgb(183, 183, 183);
+    text-align: center;
+}
+
+.cajita{
+    width: 100px;
+    height: 100px;
+}
+
+.Solid{
+    border: 5px Solid black;
+}
+.Dotted{
+    border: 5px Dotted black;
+}
+.Dashed{
+    border: 5px Dashed black;
+}
+.Double{
+    border: 5px Double black;
+}
+.Groove{
+    border: 5px Groove black;
+}
+.Ridge{
+    border: 5px Ridge black;
+}
+.Inset{
+    border: 5px Inset black;
+}
+.Outset{
+    border: 5px Outset black;
+}
